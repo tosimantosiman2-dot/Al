@@ -1,0 +1,6 @@
+{
+  "name": "Ruang OTP",
+  "description": "Aplikasi Penggarap & Rental Virtual Number OTP SMS Terlengkap Indonesia dengan Deposit DANA",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
